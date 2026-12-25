@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>码产区二区区_码产区二区区官网入口_码产区二区区技术社区</title>
+<meta name="description" content="码产区二区区官方网站：专注源码托管、区块解析与开发者协作的码产区二区区平台，提供项目索引、技术解析与社区交流服务。">
+<meta name="keywords" content="码产区二区区,码产区二区区官网,码产区二区区技术社区,码产区二区区源码">
+<meta name="theme-color" content="#17374f">
+<link rel="canonical" href="https://machanqu.example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#17374f;
+  --brand-2:#1f6f8b;
+  --accent:#e08a3c;
+  --accent-soft:#f6e6d4;
+  --ink:#16232e;
+  --muted:#5b6b78;
+  --line:#dfe6ec;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(23,55,79,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);
+  color:var(--brand);letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-links{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;
+}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--accent-soft);text-decoration:none;color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#17374f 0%,#1f6f8b 58%,#2b8ea6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,138,60,.38),transparent 46%),
+             radial-gradient(circle at 12% 88%,rgba(255,255,255,.16),transparent 40%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.75rem);line-height:1.28;margin:0 0 .9rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd9ae}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;
+}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,138,60,.36)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#cf7a2c}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-visual{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-visual img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual figcaption{margin-top:.7rem;font-size:.82rem;color:rgba(255,255,255,.85)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand-2)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .6rem;color:var(--brand);
+  letter-spacing:.4px;
+}
+.sec-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--accent),var(--brand-2));margin-top:.7rem;
+}
+.sec-head p{color:var(--muted);margin:0;font-size:.96rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem 1rem;border-radius:999px;font-size:.87rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font:inherit;font-size:.88rem;min-width:min(220px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa9b5}
+.empty-tip{
+  display:none;padding:1.2rem;text-align:center;color:var(--muted);
+  background:var(--accent-soft);border-radius:var(--radius);font-size:.92rem;
+}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:0 16px 36px rgba(23,55,79,.14);border-color:#c7d7e2;
+}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--brand);line-height:1.5}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted);flex:1}
+.tag{
+  align-self:flex-start;font-size:.75rem;color:var(--brand-2);
+  background:#e8f2f6;border-radius:999px;padding:.15rem .65rem;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;
+  transition:all .16s;font-family:inherit;
+}
+.mini:hover{border-color:var(--accent);color:var(--accent)}
+.mini.liked{background:#fdf1e4;border-color:var(--accent);color:#c1701f}
+.mini.saved{background:#e8f2f6;border-color:var(--brand-2);color:var(--brand-2)}
+
+/* Timeline / notes */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.timeline li{
+  position:relative;padding:0 0 1.5rem 1.8rem;border-left:2px solid var(--line);
+}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px #fff;
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.4px}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#c7d7e2;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand);padding:.85rem 0;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.96rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0 0 1rem;font-size:.9rem;color:var(--muted)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(115deg,#17374f,#1f6f8b);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.4fr .6fr;
+  gap:1.5rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta p{margin:0;color:rgba(255,255,255,.88);font-size:.94rem}
+.cta .btn-primary{justify-self:end}
+
+/* Footer */
+footer.site{background:#0f2735;color:#cddbe4;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9bcc9}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+footer a{color:#a9bcc9}
+footer a:hover{color:#fff}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#8ba2b1;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.top-btn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-2);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,139,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px);background:var(--brand)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(15,39,53,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:300;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(520px,100%);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand)}
+.modal-box p{font-size:.9rem;color:var(--muted)}
+.modal-box label{display:block;font-size:.85rem;color:var(--ink);margin:.75rem 0 .25rem}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;
+  font:inherit;font-size:.9rem;color:var(--ink);background:#fbfdfe;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+.btn-sm{border-radius:10px;padding:.5rem 1.1rem;font-size:.88rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);font-family:inherit}
+.btn-dark{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-visual{max-width:520px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .cta .btn-primary{justify-self:start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .9rem 1rem;gap:.15rem;
+    box-shadow:0 14px 28px rgba(23,55,79,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .btns .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">码产区二区区<span>·</span>技术协作平台</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#projects">项目索引</a></li>
+        <li><a href="#updates">动态解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>码产区二区区：让每一份源码都被<em>清晰记录与快速复用</em></h1>
+      <p class="lead">
+        码产区二区区是一个面向中文开发者的源码托管与区块解析协作平台。我们把工程项目、代码区块与解析笔记放在同一条链路上，
+        让检索、阅读、复用和反馈都发生在同一个界面里。无论你是独立开发者、技术团队，还是刚开始学习的前端新人，
+        都能在码产区二区区找到可直接落地的参考实现。
+      </p>
+      <ul class="hero-tags">
+        <li>源码索引</li>
+        <li>区块解析</li>
+        <li>协作评审</li>
+        <li>版本追踪</li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-primary" href="#projects">浏览项目索引</a>
+        <a class="btn btn-ghost" href="#join">提交演示申请</a>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=60" width="900" height="675" alt="码产区二区区开发者正在检视代码区块与项目索引面板" loading="eager">
+      <figcaption>码产区二区区 · 代码区块检视与项目索引工作台</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats" aria-label="平台数据概览">
+    <div class="stat"><strong data-count="3860">3,860</strong><span>已收录项目</span></div>
+    <div class="stat"><strong data-count="12700">12,700</strong><span>代码区块解析</span></div>
+    <div class="stat"><strong data-count="540">540</strong><span>每周协作评审</span></div>
+    <div class="stat"><strong data-count="98">98%</strong><span>索引可用率</span></div>
+  </div>
+</div>
+
+<main id="main">
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>码产区二区区在做什么</h2>
+        <p>从一个关键词出发，把散落在仓库、笔记与聊天记录里的实践重新组织成可检索的结构。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=700&q=60" width="700" height="438" alt="码产区二区区项目索引页面展示多个源码仓库卡片" loading="lazy">
+          <div class="card-body">
+            <span class="tag">项目索引</span>
+            <h3>统一的项目入口</h3>
+            <p>码产区二区区把每个工程项目标注技术栈、维护状态与适用场景，按语言与领域建立多级索引，让查找从“翻仓库”变成“看目录”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=700&q=60" width="700" height="438" alt="码产区二区区区块解析界面中高亮的函数片段与注释" loading="lazy">
+          <div class="card-body">
+            <span class="tag">区块解析</span>
+            <h3>可读的代码区块</h3>
+            <p>把大文件拆成职责明确的区块，每一块都附带用途说明、调用关系与常见改动点，让阅读速度与理解深度同时提升。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=60" width="700" height="438" alt="码产区二区区社区成员围坐讨论源码评审与迭代方案" loading="lazy">
+          <div class="card-body">
+            <span class="tag">协作评审</span>
+            <h3>看得见的修改轨迹</h3>
+            <p>每次提交都记录修改原因与影响范围，评审意见与代码版本互相绑定，回看历史时不必再凭记忆还原上下文。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>码产区二区区项目索引</h2>
+        <p>按领域筛选，或直接搜索项目名称与关键词。列表实时反馈，输入即可过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="项目筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="前端" aria-pressed="false">前端</button>
+        <button class="chip" data-filter="后端" aria-pressed="false">后端</button>
+        <button class="chip" data-filter="工具" aria-pressed="false">工具</button>
+        <button class="chip" data-filter="数据" aria-pressed="false">数据</button>
+        <div class="search-box">
+          <label class="skip" for="q">搜索项目</label>
+          <input id="q" type="search" placeholder="搜索码产区二区区项目…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="projectGrid">
+        <article class="card" data-cat="前端" data-name="轻量组件库 快照系统">
+          <img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=700&q=60" width="700" height="438" alt="码产区二区区轻量组件库项目的主页界面截图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">前端</span>
+            <h3>轻量组件库 · 快照系统</h3>
+            <p>零依赖的组件快照工具，支持把任意界面状态导出为可回放的区块记录，适合做视觉回归与设计走查。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <b>128</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="后端" data-name="区块解析 网关服务">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=60" width="700" height="438" alt="码产区二区区区块解析网关服务处理请求的代码界面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">后端</span>
+            <h3>区块解析 · 网关服务</h3>
+            <p>以区块为单位分发请求，内置限流、缓存与重试策略，最小配置即可承载中等规模团队的接口调用。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <b>204</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具" data-name="索引生成 命令行">
+          <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=700&q=60" width="700" height="438" alt="码产区二区区索引生成命令行工具在终端中运行的样子" loading="lazy">
+          <div class="card-body">
+            <span class="tag">工具</span>
+            <h3>索引生成 · 命令行</h3>
+            <p>扫描本地目录自动生成码产区二区区可识别的项目索引文件，附带变更对比与冲突提示，接入只需一条命令。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <b>96</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数据" data-name="指标看板 区块统计">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=60" width="700" height="438" alt="码产区二区区指标看板展示代码区块统计图表" loading="lazy">
+          <div class="card-body">
+            <span class="tag">数据</span>
+            <h3>指标看板 · 区块统计</h3>
+            <p>把提交频率、修改热度与评审时长汇成看板，帮助团队判断哪些区块需要优先重构。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <b>173</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="前端" data-name="主题令牌 样式迁移">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=60" width="700" height="438" alt="码产区二区区主题令牌项目展示色彩与排版变量配置" loading="lazy">
+          <div class="card-body">
+            <span class="tag">前端</span>
+            <h3>主题令牌 · 样式迁移</h3>
+            <p>用一组令牌描述颜色、间距与圆角，让新旧样式在两套体系之间平滑过渡，减少逐条替换的工作量。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <b>87</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具" data-name="评审清单 提交检查">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=60" width="700" height="438" alt="码产区二区区评审清单工具列出提交前的检查项目" loading="lazy">
+          <div class="card-body">
+            <span class="tag">工具</span>
+            <h3>评审清单 · 提交检查</h3>
+            <p>把口口相传的评审要点固化为可勾选清单，提交前自动提示缺失项，减少返工往返。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <b>142</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的项目，换个关键词或清空筛选试试。</p>
+    </div>
+  </section>
+
+  <section id="updates">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>码产区二区区动态解析</h2>
+        <p>平台近期整理、解析与上线的内容，按时间倒序排列。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>区块解析模板更新至第三版</h3>
+          <p>新版模板将“用途、输入、输出、注意事项”四段列为必填项，减少了阅读者来回翻找定义的时间，也让评审问题的定位更准确。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-06">2026年12月6日</time>
+          <h3>索引生成命令行工具支持增量扫描</h3>
+          <p>在大型目录下不再全量重建索引，仅对变更区块重新描述。实测在八千条记录的仓库中，索引耗时下降约六成。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-24">2026年11月24日</time>
+          <h3>码产区二区区开放评审清单共享</h3>
+          <p>团队可以把内部评审清单导出为通用格式并互相导入，新成员入职第一天就能按照同一套标准给出反馈。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-10">2026年11月10日</time>
+          <h3>看板新增“待重构区块”视图</h3>
+          <p>结合修改频率与评审时长两项指标，看板会自动标出长期被反复调整的区块，帮助安排下一轮重构的优先顺序。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于码产区二区区的常见问题</h2>
+        <p>点击问题即可展开答案，内容围绕平台使用与协作流程整理。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>码产区二区区适合什么样的团队使用？</summary>
+          <p>从两三个人的小团队到几十人的技术组都可以。只要存在“代码反复被不同人阅读和修改”的情况，项目索引与区块解析就能发挥作用。</p>
+        </details>
+        <details>
+          <summary>如何提交自己的项目到码产区二区区索引？</summary>
+          <p>在项目页点击“提交演示申请”，填写名称、技术栈与简述即可。平台会在二十四小时内完成初筛，通过后项目卡片将出现在对应分类下。</p>
+        </details>
+        <details>
+          <summary>区块解析的内容由谁撰写？</summary>
+          <p>由项目维护者撰写初稿，社区成员在评审环节补充与修正。每条解析都保留修改记录，可以直接查看某个结论是哪一次讨论确定下来的。</p>
+        </details>
+        <details>
+          <summary>平台上的数据会被公开吗？</summary>
+          <p>默认仅项目结构与解析文字公开，指标看板中的提交频率等统计信息只在团队成员范围内可见，可由管理员按需调整可见范围。</p>
+        </details>
+        <details>
+          <summary>码产区二区区是否支持私有部署？</summary>
+          <p>支持。索引生成工具与网关服务均可独立部署在内网，解析模板与评审清单沿用同一套标准，便于内外部统一。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把下一个项目放进码产区二区区</h2>
+          <p>提交演示申请后，你会收到一份索引接入说明与区块解析模板示例。我们建议先挑一个稳定运行中的小项目试接入，再逐步扩大范围。</p>
+        </div>
+        <button class="btn btn-primary" id="joinBtn">填写申请</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>码产区二区区</h3>
+        <p>码产区二区区是一个以源码索引与区块解析为核心的中文技术协作平台，帮助团队把实践沉淀成可检索、可复用、可持续维护的知识结构。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#projects">项目索引</a></li>
+          <li><a href="#updates">动态解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>邮箱：hello@machanqu.example.com</li>
+          <li>工作时间：周一至周五 9:30 – 18:30</li>
+          <li><a href="#join">提交项目申请</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 码产区二区区 保留所有权利</span>
+      <span>码产区二区区官网 · 源码索引与区块解析平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提交演示申请</h3>
+    <p>填写项目基本信息，我们会尽快与你联系并提供索引接入说明。</p>
+    <label for="mName">项目名称</label>
+    <input id="mName" type="text" placeholder="例如：轻量组件库">
+    <label for="mStack">技术栈</label>
+    <input id="mStack" type="text" placeholder="例如：TypeScript / Node.js">
+    <label for="mDesc">一句话介绍</label>
+    <textarea id="mDesc" rows="3" placeholder="项目解决什么问题"></textarea>
+    <div class="modal-actions">
+      <button class="btn-sm" id="modalCancel">取消</button>
+      <button class="btn-sm btn-dark" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle'),links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var secs=[].slice.call(document.querySelectorAll('main section[id]'));
+  var navA=[].slice.call(document.querySelectorAll('.nav-links a'));
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120,cur='';
+    secs.forEach(function(s){ if(s.offsetTop<=y) cur=s.id; });
+    navA.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+    topBtn.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+
+  /* 筛选与搜索 */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('#projectGrid .card'));
+  var q=document.getElementById('q'),emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+  function applyFilter(){
+    var term=(q.value||'').trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var okCat=(activeFilter==='all'||c.dataset.cat===activeFilter);
+      var text=(c.dataset.name+' '+c.textContent).toLowerCase();
+      var okTerm=(!term||text.indexOf(term)>-1);
+      var ok=okCat&&okTerm;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      activeFilter=ch.dataset.filter;
+      applyFilter();
+    });
+  });
+  q.addEventListener('input',applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b'),n=parseInt(b.textContent,10);
+      var on=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      b.textContent=on?n+1:n;
+      btn.firstChild.nodeValue=on?'♥ 已赞 ':'♡ 点赞 ';
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入码产区二区区收藏夹':'已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 申请弹窗 */
+  var modal=document.getElementById('joinModal');
+  function openModal(){modal.classList.add('open');document.getElementById('mName').focus();}
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('joinBtn').addEventListener('click',openModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var name=document.getElementById('mName').value.trim();
+    if(!name){showToast('请先填写项目名称');return;}
+    closeModal();
+    showToast('申请已提交，感谢参与码产区二区区');
+    document.getElementById('mName').value='';
+    document.getElementById('mStack').value='';
+    document.getElementById('mDesc').value='';
+  });
+  modal.addEventListener('click',function(e){ if(e.target===modal) closeModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
+
+  /* 统计数字动效 */
+  var stats=document.querySelectorAll('.stat strong');
+  var done=false;
+  function runStats(){
+    if(done) return;
+    var el=document.querySelector('.stats');
+    if(!el) return;
+    if(el.getBoundingClientRect().top>window.innerHeight) return;
+    done=true;
+    stats.forEach(function(s){
+      var target=parseInt(s.dataset.count,10),cur=0,step=Math.max(1,Math.round(target/40));
+      var suffix=s.textContent.indexOf('%')>-1?'%':'';
+      var t=setInterval(function(){
+        cur+=step;
+        if(cur>=target){cur=target;clearInterval(t);}
+        s.textContent=target>999?cur.toLocaleString('en-US')+suffix:String(cur)+suffix;
+      },26);
+    });
+  }
+  window.addEventListener('scroll',runStats,{passive:true});
+  runStats();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://machanqu.example.com/#website",
+      "name":"码产区二区区",
+      "url":"https://machanqu.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"码产区二区区是一个以源码索引与区块解析为核心的中文技术协作平台。",
+      "publisher":{"@id":"https://machanqu.example.com/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://machanqu.example.com/#org",
+      "name":"码产区二区区",
+      "url":"https://machanqu.example.com/",
+      "logo":"https://machanqu.example.com/logo.png",
+      "email":"hello@machanqu.example.com",
+      "sameAs":["https://machanqu.example.com/"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"码产区二区区适合什么样的团队使用？",
+          "acceptedAnswer":{"@type":"Answer","text":"从两三个人的小团队到几十人的技术组都可以，只要存在代码反复被不同人阅读和修改的情况即可使用。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何提交自己的项目到码产区二区区索引？",
+          "acceptedAnswer":{"@type":"Answer","text":"在项目页点击提交演示申请，填写名称、技术栈与简述，平台会在二十四小时内完成初筛。"}
+        },
+        {
+          "@type":"Question",
+          "name":"码产区二区区是否支持私有部署？",
+          "acceptedAnswer":{"@type":"Answer","text":"支持。索引生成工具与网关服务均可独立部署在内网，解析模板与评审清单沿用同一套标准。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
